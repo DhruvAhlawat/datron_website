@@ -1,17 +1,27 @@
-# Datron — developer hub (static site)
+# Datron: developer hub (static site)
 
-This repo hosts the **main Datron** landing page. Individual apps (e.g. PocketPad) live in their own repositories and are linked via absolute URLs.
+The landing page at https://datronapps.com. Each app has its own site and repository
+(pocketpad, kitna, hideout and luminism under `*.datronapps.com`); this page links to them.
 
-## Configure cross-links
+## Editing
 
-Edit **`site_content/site_urls.js`** — set `pocketpadPagesSiteOrigin` to the public PocketPad site root (no trailing slash), e.g. `https://pocketpad.datronapps.com`. Keep that value in sync with **`pocketpad_website/site_content/public_site_urls.js`** in the PocketPad repo.
+Plain static HTML and CSS, no build step and no JavaScript:
 
-Set `hideoutSiteOrigin` to the Hideout site root, `https://hideout.datronapps.com`, and keep it in sync with **`foldervault_website/site_content/public_site_urls.js`**. `apps/hideout/index.html` and the old `apps/foldervault/index.html` (the app was called Folder Vault until 2026-10-03) redirect to that site.
+- `index.html`: all copy and links. Add an app by copying an `<article class="app">` block;
+  `--tint` is the app's own colour, used for the glow under its icon.
+- `styles.css`: colour tokens at the top (light first, dark below), then layout.
+- `assets/icons/`: app icons (512 px). Keep local copies so the hub never depends on another site being up.
+- `assets/brand/`: the Datron mark. `mark.svg` (ink on transparent), `icon.svg` (blue tile),
+  PNG sizes, `og-image.png` (link previews). `favicon.ico` lives at the root.
+
+`apps/*/index.html` are redirects from old paths and do not use the stylesheet.
+
+## Preview locally
+
+    python -m http.server 8095
+
+then open http://localhost:8095.
 
 ## GitHub Pages
 
-Enable Pages from the `main` branch / root (or `/docs`). The site is plain static HTML + ES modules; no build step.
-
-## Shared CSS
-
-`styles.css` is copied from the PocketPad site and may diverge over time; adjust both if you want identical chrome.
+Served from the `master` branch root with the `CNAME` file.

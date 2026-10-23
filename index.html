@@ -3,23 +3,114 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Datron</title>
-    <meta name="description" content="Apps and projects by Datron, including PocketPad (phone as controller), Kitna (private spending tracker for Indian bank statements and notifications) Hideout (VR video player, private web browser and file vault for Meta Quest, with streaming from your PC) and Luminism (a shadow-sculpting puzzle for Meta Quest)." />
+    <title>Datron: apps for Android, PC and Meta Quest</title>
+    <meta name="description" content="Apps by Datron, an independent developer: PocketPad (phone as a controller), Kitna (private spending tracker for Indian bank statements and notifications), Hideout (VR video player, private browser and file vault for Meta Quest) and Luminism (a shadow-sculpting puzzle for Meta Quest)." />
+    <meta name="theme-color" content="#F4F5F7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101218" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="./assets/brand/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://datronapps.com/" />
+    <meta property="og:title" content="Datron" />
+    <meta property="og:description" content="Apps for Android, PC and Meta Quest, made and supported by one independent developer." />
+    <meta property="og:image" content="https://datronapps.com/assets/brand/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body id="top">
-    <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
-    <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+  <body>
+    <a class="skip" href="#apps">Skip to apps</a>
 
-    <header class="container site-header" id="dh-header"></header>
-    <main class="container" id="dh-main"></main>
-    <footer class="container footer" id="dh-footer"></footer>
-    <script type="module" src="./site_content/datron_home_site.js"></script>
+    <header class="wrap top">
+      <a class="brand" href="./" aria-label="Datron home">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="12" width="11" height="40" rx="2.5"/><path d="M29.5 12H32a20 20 0 0 1 0 40h-2.5a2.5 2.5 0 0 1-2.5-2.5v-35a2.5 2.5 0 0 1 2.5-2.5z"/></svg>
+        <span>Datron</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#apps">Apps</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="wrap hero" aria-labelledby="hero-title">
+        <svg class="hero-mark" viewBox="0 0 64 64" aria-hidden="true"><rect class="stem" x="12" y="12" width="11" height="40" rx="2.5"/><path class="bowl" d="M29.5 12H32a20 20 0 0 1 0 40h-2.5a2.5 2.5 0 0 1-2.5-2.5v-35a2.5 2.5 0 0 1 2.5-2.5z"/></svg>
+        <h1 id="hero-title">Datron</h1>
+        <p class="lede">Apps for Android, PC and Meta Quest, made and supported by one independent developer who likes building fun things.</p>
+      </section>
+
+      <div id="apps">
+        <section class="wrap group" aria-labelledby="g-phone">
+          <div class="group-head">
+            <h2 id="g-phone">Phone and PC</h2>
+            <p>For Android phones and computers. Downloads and setup notes are on each app's site.</p>
+          </div>
+          <div class="apps">
+            <article class="app" style="--tint: #1cd760">
+              <img src="./assets/icons/pocketpad_512.png" alt="" width="88" height="88" decoding="async" />
+              <div class="app-body">
+                <h3>PocketPad</h3>
+                <p class="platform">Android, with Windows, Mac, Linux and smart TVs</p>
+                <p>Turns your phone into a low-latency gamepad, mouse and keyboard, media remote or slide clicker for your PC, another Android device or a smart TV, over Bluetooth or Wi-Fi.</p>
+                <a class="btn" href="https://pocketpad.datronapps.com/apps/pocketpad/index.html">Open PocketPad</a>
+              </div>
+            </article>
+            <article class="app" style="--tint: #3fc1a5">
+              <img src="./assets/icons/kitna_512.png" alt="" width="88" height="88" decoding="async" />
+              <div class="app-body">
+                <h3>Kitna</h3>
+                <p class="platform">Android</p>
+                <p>A private spending tracker. It reads bank notifications and statements from Indian banks, GPay, PhonePe and Paytm, sorts every rupee into categories and finds your subscriptions. No account, fully offline.</p>
+                <a class="btn" href="https://kitna.datronapps.com/">Open Kitna</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="wrap group" aria-labelledby="g-quest">
+          <div class="group-head">
+            <h2 id="g-quest">Meta Quest</h2>
+            <p>For Quest headsets, from the Meta Horizon Store.</p>
+          </div>
+          <div class="apps">
+            <article class="app" style="--tint: #8f7bff">
+              <img src="./assets/icons/hideout_512.png" alt="" width="88" height="88" decoding="async" />
+              <div class="app-body">
+                <h3>Hideout</h3>
+                <p class="platform">Meta Quest</p>
+                <p>A video player, private web browser and file vault. Watch flat, 3D, VR180 and 360 video from the headset, your PC or NAS (SMB, SFTP or FTP) or any web page, and lock private files in password-protected vaults. No account, no ads.</p>
+                <a class="btn" href="https://hideout.datronapps.com/apps/hideout/index.html">Open Hideout</a>
+              </div>
+            </article>
+            <article class="app" style="--tint: #ffb547">
+              <img src="./assets/icons/luminism_512.png" alt="" width="88" height="88" decoding="async" />
+              <div class="app-body">
+                <h3>Luminism</h3>
+                <p class="platform">Meta Quest <span class="soon">Coming soon</span></p>
+                <p>A calm shadow-sculpting puzzle. Build a sculpture of blocks so its shadows paint the pictures on the walls, under a real night sky, with up to three lamps and coloured glass that mix light.</p>
+                <a class="btn" href="https://luminism.datronapps.com/">Open Luminism</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="mail"><a href="mailto:support@datronapps.com">support@datronapps.com</a></p>
+        <p>Found a bug or have an idea? Start the subject with <strong>Bug detected</strong> or <strong>Feature request</strong> so your email lands in the right pile. The buttons below fill that in for you.</p>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:support@datronapps.com?subject=Bug%20detected%3A%20">Report a bug</a>
+          <a class="btn btn-quiet" href="mailto:support@datronapps.com?subject=Feature%20request%3A%20">Suggest a feature</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <p>&copy; 2026 Datron. Independent developer.</p>
+    </footer>
   </body>
 </html>
