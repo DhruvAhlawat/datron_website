@@ -22,6 +22,7 @@ export const DatronHomeContent = {
   paths: {
     stylesheet: "./styles.css",
     datronHome: "./index.html",
+    datronLogoSrc: "./assets/brand/datron-logo-192.png",
     pocketPadPageHref: POCKETPAD_OVERVIEW,
     pocketPadIconSrc: `${PP}/assets/icons/gamepad_1.png`,
     pocketPadIconAlt: "PocketPad app icon",
@@ -259,7 +260,13 @@ function buildHeader(c) {
   brand.className = "brand-datron";
   brand.href = c.paths.datronHome;
   brand.setAttribute("aria-current", "page");
-  brand.textContent = c.header.brandLabel;
+  const logo = document.createElement("img");
+  logo.className = "brand-datron__logo";
+  logo.src = c.paths.datronLogoSrc;
+  logo.alt = "";
+  logo.width = 40;
+  logo.height = 40;
+  brand.append(logo, c.header.brandLabel);
 
   const nav = document.createElement("nav");
   nav.className = "nav-links";

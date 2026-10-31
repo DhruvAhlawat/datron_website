@@ -123,6 +123,9 @@ body.page-pocketpad {
 }
 
 .brand-datron {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 1.35rem;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -135,6 +138,12 @@ body.page-pocketpad {
 
 .brand-datron:hover {
   opacity: 0.92;
+}
+
+.brand-datron__logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
 }
 
 .nav-links {
