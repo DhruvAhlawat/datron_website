@@ -15,13 +15,13 @@ const LUMINISM_OVERVIEW = "https://luminism.datronapps.com/";
 
 export const DatronHomeContent = {
   meta: {
-    title: "Datron",
-    description: "Apps and projects by Datron, including PocketPad (phone as controller), Kitna (private spending tracker for Indian bank statements and notifications) Hideout (VR video player, private web browser and file vault for Meta Quest, with streaming from your PC) and Luminism (a shadow-sculpting puzzle for Meta Quest).",
+    title: "Datron: apps for Android, PC and Meta Quest",
+    description: "Apps by Datron: PocketPad (phone as a controller), Kitna (private spending tracker), Hideout (VR video player and file vault for Meta Quest) and Luminism (VR shadow puzzle).",
   },
 
   paths: {
     stylesheet: "./styles.css",
-    datronHome: "./index.html",
+    datronHome: "./",
     datronLogoSrc: "./assets/brand/datron-logo-192.png",
     pocketPadPageHref: POCKETPAD_OVERVIEW,
     pocketPadIconSrc: `${PP}/assets/icons/gamepad_1.png`,
@@ -108,7 +108,7 @@ export const DatronHomeContent = {
         {
           title: "Luminism",
           description_html:
-            "A calm <strong>shadow-sculpting puzzle for Meta Quest</strong>. Build a sculpture of blocks so its <strong>shadows paint the pictures on the walls</strong>, under a real night sky. Up to <strong>three lamps</strong> and <strong>coloured glass</strong> mix light as you go, with music that answers every move. Coming soon.",
+            "A calm <strong>shadow-sculpting puzzle for Meta Quest</strong>. Build a sculpture of blocks so its <strong>shadows paint the pictures on the walls</strong>, under a real night sky. Up to <strong>three lamps</strong> and <strong>coloured glass</strong> mix light as you go, with music that answers every move. Pre-order now.",
           ctaHref: LUMINISM_OVERVIEW,
           ctaLabel: "Go to page",
           iconSrcKey: "luminism",
