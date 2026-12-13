@@ -11,12 +11,13 @@ const PP = pocketpadPagesSiteOrigin.replace(/\/$/, "");
 const POCKETPAD_OVERVIEW = pocketpadOverviewUrl;
 const HIDEOUT_OVERVIEW = hideoutOverviewUrl;
 const KITNA_OVERVIEW = "https://kitna.datronapps.com/";
+const TESSEL_OVERVIEW = "https://tessel.datronapps.com/";
 const LUMINISM_OVERVIEW = "https://luminism.datronapps.com/";
 
 export const DatronHomeContent = {
   meta: {
     title: "Datron: apps for Android, PC and Meta Quest",
-    description: "Apps by Datron: PocketPad (phone as a controller), Kitna (private spending tracker), Hideout (VR video player and file vault for Meta Quest) and Luminism (VR shadow puzzle).",
+    description: "Apps by Datron: PocketPad (phone as a controller), Kitna (private spending tracker), Tessel (offline photo gallery), Hideout (VR video player and file vault for Meta Quest) and Luminism (VR shadow puzzle).",
   },
 
   paths: {
@@ -32,6 +33,8 @@ export const DatronHomeContent = {
     hideoutIconAlt: "Hideout app icon",
     kitnaIconSrc: "./assets/icons/kitna_512.png",
     kitnaIconAlt: "Kitna app icon",
+    tesselIconSrc: "./assets/icons/tessel_512.png",
+    tesselIconAlt: "Tessel app icon",
     luminismIconSrc: "./assets/icons/luminism_512.png",
     luminismIconAlt: "Luminism app icon",
   },
@@ -49,6 +52,7 @@ export const DatronHomeContent = {
         items: [
           { label: "PocketPad", href: POCKETPAD_OVERVIEW },
           { label: "Kitna", href: KITNA_OVERVIEW },
+          { label: "Tessel", href: TESSEL_OVERVIEW },
         ],
       },
       {
@@ -89,6 +93,14 @@ export const DatronHomeContent = {
           ctaHref: KITNA_OVERVIEW,
           ctaLabel: "Go to page",
           iconSrcKey: "kitna",
+        },
+        {
+          title: "Tessel Smart Gallery",
+          description_html:
+            "An <strong>offline photo gallery</strong> for Android. <strong>Search your photos by describing them</strong>, see everyone <strong>grouped by face</strong>, clear duplicates and hide private photos. It all runs on your phone, and <strong>your photos are never uploaded</strong>.",
+          ctaHref: TESSEL_OVERVIEW,
+          ctaLabel: "Go to page",
+          iconSrcKey: "tessel",
         },
       ],
     },
@@ -149,6 +161,9 @@ function iconSrcFor(item, paths) {
   if (item.iconSrcKey === "kitna") {
     return paths.kitnaIconSrc;
   }
+  if (item.iconSrcKey === "tessel") {
+    return paths.tesselIconSrc;
+  }
   if (item.iconSrcKey === "luminism") {
     return paths.luminismIconSrc;
   }
@@ -164,6 +179,9 @@ function iconAltFor(item, paths) {
   }
   if (item.iconSrcKey === "kitna") {
     return paths.kitnaIconAlt;
+  }
+  if (item.iconSrcKey === "tessel") {
+    return paths.tesselIconAlt;
   }
   if (item.iconSrcKey === "luminism") {
     return paths.luminismIconAlt;
