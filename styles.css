@@ -434,6 +434,47 @@ button.nav-link {
   background: #6FCABF;
 }
 
+/* Scram promo card: the game's dark navy signs with its desert orange. */
+.apps-section > .app-row.app-row--scram {
+  border-color: #4a3350;
+  background: linear-gradient(165deg, #2b2140 0%, #16121f 100%);
+  box-shadow:
+    0 0 0 1px rgba(255, 154, 61, 0.08),
+    0 14px 42px rgba(0, 0, 0, 0.35);
+}
+
+.app-row.app-row--scram .app-row__body h2 {
+  color: #fff6ec;
+}
+
+.app-row.app-row--scram .app-row__body p {
+  color: #b3a6bd;
+}
+
+.app-row.app-row--scram .app-row__body p strong {
+  color: #ffbf7a;
+  font-weight: 600;
+}
+
+.app-row.app-row--scram .app-row__visual img {
+  box-shadow:
+    0 0 0 1px #4a3350,
+    0 12px 40px rgba(0, 0, 0, 0.38);
+}
+
+.app-row.app-row--scram .btn-primary {
+  color: #2b1608;
+  background: #ff9f45;
+  box-shadow:
+    0 4px 22px rgba(0, 0, 0, 0.32),
+    0 0 0 1px rgba(255, 159, 69, 0.2);
+}
+
+.app-row.app-row--scram .btn-primary:hover {
+  color: #2b1608;
+  background: #ffb56d;
+}
+
 /* Luminism promo card: the Luminism site's night sky with its warm lamp glow. */
 .apps-section > .app-row.app-row--luminism {
   border-color: #2a2748;

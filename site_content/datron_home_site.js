@@ -12,12 +12,13 @@ const POCKETPAD_OVERVIEW = pocketpadOverviewUrl;
 const HIDEOUT_OVERVIEW = hideoutOverviewUrl;
 const KITNA_OVERVIEW = "https://kitna.datronapps.com/";
 const TESSEL_OVERVIEW = "https://tessel.datronapps.com/";
+const SCRAM_OVERVIEW = "https://scram.datronapps.com/";
 const LUMINISM_OVERVIEW = "https://luminism.datronapps.com/";
 
 export const DatronHomeContent = {
   meta: {
     title: "Datron: apps for Android, PC and Meta Quest",
-    description: "Apps by Datron: PocketPad (phone as a controller), Kitna (private spending tracker), Tessel (offline photo gallery), Hideout (VR video player and file vault for Meta Quest) and Luminism (VR shadow puzzle).",
+    description: "Apps by Datron: PocketPad (phone as a controller), Kitna (private spending tracker), Tessel (offline photo gallery), Scram (car chase game), Hideout (VR video player and file vault for Meta Quest) and Luminism (VR shadow puzzle).",
   },
 
   paths: {
@@ -35,6 +36,8 @@ export const DatronHomeContent = {
     kitnaIconAlt: "Kitna app icon",
     tesselIconSrc: "./assets/icons/tessel_512.png",
     tesselIconAlt: "Tessel app icon",
+    scramIconSrc: "./assets/icons/scram_512.png",
+    scramIconAlt: "Scram game icon",
     luminismIconSrc: "./assets/icons/luminism_512.png",
     luminismIconAlt: "Luminism app icon",
   },
@@ -53,6 +56,7 @@ export const DatronHomeContent = {
           { label: "PocketPad", href: POCKETPAD_OVERVIEW },
           { label: "Kitna", href: KITNA_OVERVIEW },
           { label: "Tessel", href: TESSEL_OVERVIEW },
+          { label: "Scram", href: SCRAM_OVERVIEW },
         ],
       },
       {
@@ -101,6 +105,14 @@ export const DatronHomeContent = {
           ctaHref: TESSEL_OVERVIEW,
           ctaLabel: "Go to page",
           iconSrcKey: "tessel",
+        },
+        {
+          title: "Scram: Car chase",
+          description_html:
+            "A free <strong>car chase game</strong> for Android. The police are faster, but you turn sharper: <strong>swerve at the last second and make them crash</strong>. Play with <strong>one thumb</strong> through five worlds with tornadoes, avalanches and lava, and unlock eight getaway cars. <strong>Works offline</strong>.",
+          ctaHref: SCRAM_OVERVIEW,
+          ctaLabel: "Go to page",
+          iconSrcKey: "scram",
         },
       ],
     },
@@ -164,6 +176,9 @@ function iconSrcFor(item, paths) {
   if (item.iconSrcKey === "tessel") {
     return paths.tesselIconSrc;
   }
+  if (item.iconSrcKey === "scram") {
+    return paths.scramIconSrc;
+  }
   if (item.iconSrcKey === "luminism") {
     return paths.luminismIconSrc;
   }
@@ -182,6 +197,9 @@ function iconAltFor(item, paths) {
   }
   if (item.iconSrcKey === "tessel") {
     return paths.tesselIconAlt;
+  }
+  if (item.iconSrcKey === "scram") {
+    return paths.scramIconAlt;
   }
   if (item.iconSrcKey === "luminism") {
     return paths.luminismIconAlt;
@@ -322,7 +340,7 @@ function buildAppArticle(c, app) {
   if (!app || !String(app.title).trim()) return null;
 
   const article = document.createElement("article");
-  const rowModifier = { pocketPad: " app-row--pocketpad", hideout: " app-row--hideout", kitna: " app-row--kitna", luminism: " app-row--luminism" };
+  const rowModifier = { pocketPad: " app-row--pocketpad", hideout: " app-row--hideout", kitna: " app-row--kitna", scram: " app-row--scram", luminism: " app-row--luminism" };
   article.className = "app-row" + (rowModifier[app.iconSrcKey] || "");
 
   const visual = document.createElement("div");
